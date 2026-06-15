@@ -15,16 +15,16 @@
   "type": "commonjs",
   "dependencies": {
     "@clerk/express": "^1.7.60",
+    "better-sqlite3": "^12.10.1",
     "cors": "^2.8.5",
-    "dotenv": "^17.2.3",
+    "dotenv": "^17.4.2",
     "drizzle-orm": "^0.44.7",
-    "express": "^5.2.1",
-    "pg": "^8.16.3"
+    "express": "^5.2.1"
   },
   "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
-    "@types/pg": "^8.15.6",
     "drizzle-kit": "^0.31.7",
     "nodemon": "^3.1.11",
     "ts-node": "^10.9.2",
